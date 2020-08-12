@@ -25,13 +25,15 @@ et remplacer
 par
 ```
 // ==UserScript==
-// @name         JKLM Overlay
+// @name         JKLM Overlay Officiel
 // @namespace    http://tampermonkey.net/
 // @version      0.1
 // @description  Bombparty Overlay + JKLM autolinker
 // @author       Macadelic
 // @match        https://jklm.fun/*
+// @match        https://jklm.macadelic.wtf/*
 // @match        https://*.jklm.fun/games/bombparty/
+// @match        https://minerva.jklm.macadelic.wtf/games/bombparty/
 // @grant        none
 // ==/UserScript==
 ```
@@ -39,6 +41,6 @@ par
 
 Vous devrez normalement obtenir:
 
-![ici](https://github.com/macadelic80/jklm-overlay/blob/master/tuto3.png)
+![ici](https://dl.dropboxusercontent.com/s/xst4jz91ecrnspd/Screenshot_1.png)
 
 Puis faire CTRL+S pour sauvegarder
