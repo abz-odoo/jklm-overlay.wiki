@@ -31,9 +31,9 @@ par
 // @description  Bombparty Overlay + JKLM autolinker
 // @author       Macadelic
 // @match        https://jklm.fun/*
-// @match        https://jklm.macadelic.wtf/*
+// @match        https://jklm.macadelic.me/*
 // @match        https://*.jklm.fun/games/bombparty/
-// @match        https://minerva.jklm.macadelic.wtf/games/bombparty/
+// @match        https://minerva.jklm.macadelic.me/games/bombparty/
 // @grant        none
 // ==/UserScript==
 ```
