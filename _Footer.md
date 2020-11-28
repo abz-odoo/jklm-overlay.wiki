@@ -3,4 +3,4 @@
 # Cliquer sur le logo tampermonkey, puis sur Tableau de bord
 
 
-![test](https://dl.dropboxusercontent.com/s/hl4jdk82mo0tyat/OverlayBug.gif)
+![](https://dl.dropboxusercontent.com/s/hl4jdk82mo0tyat/OverlayBug.gif)
