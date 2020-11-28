@@ -15,8 +15,14 @@ Le code à coller:
 // @author       Macadelic
 // @match        https://jklm.fun/*
 // @match        https://jklm.macadelic.me/*
+// @match        http://jklm.macadelic.me/*
+// @match        https://www.jklm.macadelic.me/*
+// @match        http://www.jklm.macadelic.me/*
 // @match        https://*.jklm.fun/games/bombparty/
 // @match        https://minerva.jklm.macadelic.me/games/bombparty/
+// @match        http://minerva.jklm.macadelic.me/games/bombparty/
+// @match        http://www.minerva.jklm.macadelic.me/games/bombparty/
+// @match        https://www.minerva.jklm.macadelic.me/games/bombparty/
 // @grant        none
 // ==/UserScript==
 ```
