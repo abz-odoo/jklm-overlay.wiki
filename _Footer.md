@@ -1,6 +1,9 @@
-## Mettre à jour l'Overlay depuis le déploiement du nouveau node et de jklm.macadelic.wtf
+## Correction bug de l'overlay
 
-# Cliquer sur le logo tampermonkey, puis sur Tableau de bord
+Corrige les bugs suivant: 
+*      - L'overlay ne se lance pas dans tous les salons sur jklm.fun (sur phoenix et pas sur falcon)
+*      - L'overlay ne fonctionne pas sur jklm.macadelic.me
+## Suivre ces étapes:
+![](https://github.com/abz-odoo/jklm-overlay/raw/master/OverlayBug.gif)
 
-
-![](https://dl.dropboxusercontent.com/s/hl4jdk82mo0tyat/OverlayBug.gif)
+# **Ne pas oublier de sauvegarder après**
