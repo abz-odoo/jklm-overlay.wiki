@@ -13,18 +13,13 @@ Le code à coller:
 // @version      0.1
 // @description  Bombparty Overlay + JKLM autolinker
 // @author       Macadelic
-// @match        https://jklm.fun/*
-// @match        https://jklm.macadelic.me/*
-// @match        http://jklm.macadelic.me/*
-// @match        https://www.jklm.macadelic.me/*
-// @match        http://www.jklm.macadelic.me/*
+// @match        *://*.jklm.macadelic.me/*
+// @match        *://*.jklm.macadelic.me/games/bombparty/
 // @match        https://*.jklm.fun/games/bombparty/
-// @match        https://minerva.jklm.macadelic.me/games/bombparty/
-// @match        http://minerva.jklm.macadelic.me/games/bombparty/
-// @match        http://www.minerva.jklm.macadelic.me/games/bombparty/
-// @match        https://www.minerva.jklm.macadelic.me/games/bombparty/
+// @match        https://jklm.fun/*
 // @grant        none
 // ==/UserScript==
+
 ```
 
 ## Suivre ces étapes:
